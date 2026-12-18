@@ -17,10 +17,10 @@
   border-radius: var(--radius-sm) !important;
   box-shadow: none !important;
   transition:
-    background-color var(--transition-fast) !important,
-    border-color var(--transition-fast) !important,
-    color var(--transition-fast) !important,
-    box-shadow var(--transition-fast) !important,
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    box-shadow var(--transition-fast),
     transform var(--transition-fast) !important;
 }
 
@@ -354,9 +354,9 @@
   border-radius: var(--radius-lg) !important;
   box-shadow: none !important;
   transition:
-    border-color var(--transition-fast) !important,
-    box-shadow var(--transition-fast) !important,
-    transform var(--transition-fast) !important,
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    transform var(--transition-fast),
     background-color var(--transition-fast) !important;
   position: relative;
 }
